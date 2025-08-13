@@ -1,0 +1,116 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    background: Black;
+    color: White;
+    text-decoration: none;
+    list-style-type: none;
+    font-family: Helvetica, sans-serif, Arial;
+    box-sizing: border-box;
+    
+  }
+  body {
+    transition: all 0.4s ease;
+  }
+  
+  html {
+    scrollbar-width: thin;               /* "auto" or "thin" */
+    scrollbar-color: rgba(255,255,255,0.3) transparent;
+  }
+
+.Navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: black; /* or any color */
+  border: 2px solid white;
+  border-radius: 15px;
+  position: sticky;
+  top: 2px;
+}
+
+.logo {
+  display: flex;
+  font-size: 25px;
+  align-items: center;
+  gap: 10px;
+}
+
+.Navlinks {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.Navlinks a {
+  position:relative;
+  padding:10px;
+  color: white;
+  text-decoration: none;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+  }
+
+.Navlinks a:hover {
+  border-color: white;
+  border-radius: 35px;
+}
+
+.nav-btn {
+  border: 2px solid white;
+  background: black;
+  color: white;
+  padding: 10px 35px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  transform: scale(1.08); /* ✅ makes it grow */
+}
+
+.nav-btn svg {
+  vertical-align:sub;
+}
+
+
+.Section-large {
+    display: flex;
+    flex-direction: column;
+    padding: 200px 150px 600px;
+    margin-top: 5px;
+    width: auto;
+}
+
+.Section-large h1 {
+    display: flex;
+    font-size: 60px;
+}
+
+.Section-large h2 {
+    display: flex;
+    font-size: 30px;
+}
+
+.Section-large button.header-btn {
+    margin-top: 30px;
+    background-color: rgba(63, 61, 61, 0.719);
+    border: 2px solid white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    display:inline-flex;
+    max-width: fit-content;
+    transition: all 0.3s ease; /* smooth transition for all props */
+    cursor: pointer;
+}
+
+button.header-btn:hover {
+    background-color: grey;
+    opacity: 100%;    
+    transform: translateY(-10px) scale(1.1); /* ⬆️ raise upward */
+}
