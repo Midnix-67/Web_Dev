@@ -1,0 +1,23 @@
+<svg width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+  <!-- Main 'X' body (center cross) -->
+  <rect x="60" y="60" width="20" height="20" fill="white"/>
+  <rect x="90" y="90" width="20" height="20" fill="white"/>
+  <rect x="120" y="120" width="20" height="20" fill="white"/>
+  <rect x="150" y="150" width="20" height="20" fill="white"/>
+  
+  <rect x="60" y="150" width="20" height="20" fill="white"/>
+  <rect x="90" y="120" width="20" height="20" fill="white"/>
+  <rect x="120" y="90" width="20" height="20" fill="white"/>
+  <rect x="150" y="60" width="20" height="20" fill="white"/>
+
+  <!-- Arms / claws -->
+  <rect x="30" y="50" width="20" height="20" fill="white"/>
+  <rect x="190" y="50" width="20" height="20" fill="white"/>
+
+  <rect x="30" y="70" width="20" height="20" fill="white"/>
+  <rect x="190" y="70" width="20" height="20" fill="white"/>
+
+  <!-- Legs -->
+  <rect x="60" y="190" width="20" height="20" fill="white"/>
+  <rect x="150" y="190" width="20" height="20" fill="white"/>
+</svg>
